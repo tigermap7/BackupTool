@@ -1,0 +1,21 @@
+BackupTool v1.0 - 백업 도구
+===============================
+
+실행 방법:
+  BackupTool.exe 파일을 더블클릭하여 실행하세요.
+
+주요 기능:
+  ✓ 여러 폴더를 ZIP으로 백업
+  ✓ Google Drive 자동 업로드
+  ✓ 자동 백업 스케줄러 (매일/매주/매월)
+  ✓ 중복 백업 방지 (내용이 같으면 알림)
+
+설정 파일 위치:
+  %APPDATA%\BackupTool\
+  - config.json : 프로그램 설정
+  - google_credentials.json : Google API 인증 정보
+  - token.json : Google 인증 토큰
+  - last_backup_hash.json : 마지막 백업 정보
+
+버전: 1.0.0
+날짜: 2026-02-11
