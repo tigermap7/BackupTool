@@ -81,18 +81,67 @@
 - ✅ Google Drive 업로드
 - ✅ 다크/라이트 테마
 
+## ⚠️ 면책 조항
+
+**이 프로젝트는 개인용으로 제작되었습니다.**
+
+- ❌ **어떠한 보증도 제공하지 않습니다**
+- ❌ **데이터 손실, 시스템 오류 등에 대한 책임을 지지 않습니다**
+- ❌ **프로덕션 환경이나 중요한 데이터에 사용하기 전에 충분히 테스트하세요**
+- ✅ **백업의 안전성을 확인하고 여러 장소에 보관하는 것을 권장합니다**
+- ✅ **소스 코드를 검토하고 자신의 책임 하에 사용하세요**
+
+**사용 시 주의사항:**
+- 중요한 데이터는 반드시 여러 곳에 백업하세요
+- 백업 파일이 정상적으로 생성되었는지 확인하세요
+- 복원 테스트를 정기적으로 수행하세요
+
 ## 📝 라이선스
 
-이 프로젝트는 개인 및 상업적 용도로 자유롭게 사용할 수 있습니다.
+이 프로젝트는 **MIT License**로 배포됩니다.
+
+```
+MIT License
+
+Copyright (c) 2026 BackupTool
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+**간단히 말하면:**
+- ✅ 자유롭게 사용, 수정, 배포 가능
+- ✅ 개인/상업적 용도 모두 가능
+- ❌ 저작권 표시 필요
+- ❌ 개발자는 어떠한 책임도 지지 않음
 
 ## 🤝 기여
 
-버그 리포트, 기능 제안, Pull Request는 언제나 환영합니다!
+**버그 리포트, 기능 제안은 환영하지만:**
+- 이 프로젝트는 개인 프로젝트이므로 응답이 느릴 수 있습니다
+- Pull Request는 검토 후 반영 여부를 결정합니다
+- 긴급한 버그 수정이 필요하다면 Fork하여 직접 수정하는 것을 권장합니다
 
 ## 📞 문의
 
 문제가 발생하거나 질문이 있으시면 Issue를 등록해주세요.
+단, 개인 프로젝트이므로 즉각적인 대응을 보장하지 않습니다.
 
 ---
 
-**Made with ❤️ for easy and reliable backups**
+**Made with ❤️ for personal use - Use at your own risk!**
