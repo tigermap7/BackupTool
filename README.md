@@ -51,6 +51,19 @@
 - **MVVM** 패턴
 - **Google Drive API** (선택사항)
 
+## 🌲 Git Flow 브랜치 전략
+
+이 프로젝트는 **Git Flow** 워크플로우를 따릅니다.
+
+### 브랜치 구조
+- `main`: 프로덕션 릴리스 (v1.0, v1.1, ...)
+- `develop`: 다음 릴리스 개발
+- `feature/*`: 새 기능 개발
+- `release/*`: 릴리스 준비
+- `hotfix/*`: 긴급 수정
+
+자세한 내용은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요.
+
 ## 📋 시스템 요구사항
 
 - Windows 10 이상
